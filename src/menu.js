@@ -22,8 +22,8 @@ const CropsScreen = () => {
   }, [navigation]);
 
   const crops = [
-    { title: "01", source: require('../assets/icon.png'), navigateTo: 'Login' },
-    { title: "02", source: require('../assets/icon.png'), navigateTo: 'Login' },
+    { title: "Карта", source: require('../assets/map_icon.jpg'), navigateTo: 'Map' },
+    { title: "Свайп", source: require('../assets/swipe_icon.jpg'), navigateTo: 'Swipe' },
   ];
 
   const renderCard = (crop, index) => (
@@ -46,7 +46,7 @@ const CropsScreen = () => {
 
   return (
     <ImageBackground
-    source={require('../assets/favicon.png')}
+    source={require('../assets/background.jpg')}
     style={styles.background}
     resizeMode="stretch">
     <View style={styles.screenContainer}>

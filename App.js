@@ -3,6 +3,8 @@ import { NavigationContainer } from '@react-navigation/native';
 import { createNativeStackNavigator } from '@react-navigation/native-stack';
 import Login from './src/login';
 import Menu from './src/menu';
+import Map from './src/map';
+import Swipe from './src/swipe';
 
 const Stack = createNativeStackNavigator();
 
@@ -34,6 +36,16 @@ export default function App() {
           name="Menu"
           component={Menu}
           options={{ title: 'Меню' }}
+        />
+        <Stack.Screen
+          name="Map"
+          component={Map}
+          options={{ title: 'Карта' }}
+        />
+        <Stack.Screen
+          name="Swipe"
+          component={Swipe}
+          options={{ title: 'Свайп' }}
         />
       </Stack.Navigator>
       <StatusBar style="auto" />
